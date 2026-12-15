@@ -56,5 +56,6 @@ Na Abdera, desenvolvo sites, landing pages e sistemas web para empresas. Meu pon
 ---
 
 <p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,react,nextjs,postgres,supabase" alt="C#, .NET, TypeScript, React, Next.js, PostgreSQL, Supabase" width="386" /><br />
   <strong>C# &nbsp; · &nbsp; .NET &nbsp; · &nbsp; TypeScript &nbsp; · &nbsp; React &nbsp; · &nbsp; Next.js &nbsp; · &nbsp; PostgreSQL &nbsp; · &nbsp; Supabase</strong>
 </p>
